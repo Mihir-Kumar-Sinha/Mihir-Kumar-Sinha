@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Mihir Kumar Sinha 👋
+B.Tech CSE student at ITS Engineering College (graduating June 2027), building at the intersection of AI/ML and data science.
 
-<!--
-**Mihir-Kumar-Sinha/Mihir-Kumar-Sinha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔧 Core Stack
+Python · Scikit-learn · XGBoost · TensorFlow · FastAPI · Flask · React · Docker · LangChain · LangGraph · RAG Pipelines · Hugging Face
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Featured Projects
+Sales Forecasting & Demand Intelligence — End-to-end ML pipeline: EDA, time-series forecasting, and interactive Streamlit dashboard
+Doclytics — AI document analytics platform with full-stack architecture (React + Python backend)
+AgriUrban-AI — AI-powered agricultural + urban planning application
+AI Quiz Generator — Generate quizzes from documents using AI, deployed on Vercel
+📫 Connect
+GitHub: Mihir-Kumar-Sinha
+LinkedIn: Mihir Kumar Sinha
+Email: 
+amazingms912@gmail.com
